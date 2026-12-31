@@ -4,7 +4,7 @@
 
 ## Overview
 
-This repository contains the datasets, source code, and experimental results of a sentiment analysis study on public comments concerning forest and land fires (*kebakaran hutan dan lahan* or *karhutla*) on Platform 𝕏.
+This repository contains the datasets, source code, and experimental results of a sentiment analysis study on public comments concerning forest and land fires (*kebakaran hutan dan lahan* or *karhutla*) on Platform 𝕏, covering data collection, data selection, data preprocessing, weak supervision-based sentiment labeling, label agreement analysis, and IndoBERT model evaluation.
 
 This study implements a weak supervision approach using two Indonesian sentiment lexicons, InSet and SentiWords_ID. A label agreement mechanism is applied to compare sentiment labels generated independently by both lexicons. Comments with matching positive and negative labels are subsequently used to construct the training dataset for IndoBERT fine-tuning.
 
@@ -14,7 +14,7 @@ The main objective is to investigate the agreement between InSet and SentiWords_
 
 The objectives of this study are:
 
-1. To collect and preprocess public comments concerning forest and land fires on Platform 𝕏.
+1. To collect, select, and preprocess public comments concerning forest and land fires on Platform 𝕏.
 2. To generate sentiment labels using the InSet and SentiWords_ID lexicons through a weak supervision approach.
 3. To compare the labeling results of both lexicons using a label agreement mechanism.
 4. To construct a binary sentiment classification dataset using the agreed positive and negative labels.
@@ -75,13 +75,14 @@ After preprocessing, 3,844 comments remained for sentiment labeling.
 
 The research workflow consists of the following stages:
 
-1. Data collection and selection
-2. Data preprocessing
-3. Sentiment labeling using weak supervision
-4. Label agreement mechanism
-5. Data splitting and class imbalance handling
-6. IndoBERT implementation
-7. Model evaluation
+1. Data collection
+2. Data selection
+3. Data preprocessing
+4. Weak supervision-based sentiment labeling using InSet and SentiWords_ID
+5. Label agreement analysis
+6. Data splitting and class imbalance handling
+7. IndoBERT implementation and fine-tuning
+8. Model evaluation
 
 ### 1. Weak Supervision-Based Sentiment Labeling
 
