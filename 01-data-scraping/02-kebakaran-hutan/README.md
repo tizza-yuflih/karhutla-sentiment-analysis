@@ -1,6 +1,6 @@
 # Forest Fire Data Scraping
 
-This directory contains the Python notebook and monthly datasets collected from Platform X using the search keyword **"kebakaran hutan"**.
+This directory contains the Python notebook and datasets collected from Platform X using the search keyword **"kebakaran hutan"**.
 
 Data collection was conducted using Tweet Harvest through Google Colab during the observation period from August 1 to November 30, 2026.
 
@@ -21,18 +21,19 @@ August 1 – November 30, 2026.
 
 ## Repository Contents
 
-| File | Description | Number of Records |
-|---|---|---:|
-| 2_SCRAPING_KEBAKARAN_HUTAN_AUGUST_NOVEMBER_2026.ipynb | Python notebook for data scraping | - |
-| KARHUTLA_AGUSTUS_2026_1.csv | August dataset | 526 |
-| KARHUTLA_SEPTEMBER_2026_1.csv | September dataset | 641 |
-| KARHUTLA_OKTOBER_2026_1.csv | October dataset | 460 |
-| KARHUTLA_NOVEMBER_2026_1.csv | November dataset | 440 |
+| File | Description |
+|---|---|
+| 2_SCRAPING_KEBAKARAN_HUTAN_AUGUST_NOVEMBER_2026.ipynb | Python notebook for data scraping |
+| KARHUTLA_AGUSTUS_2026_1.csv | August dataset |
+| KARHUTLA_SEPTEMBER_2026_1.csv | September dataset |
+| KARHUTLA_OKTOBER_2026_1.csv | October dataset |
+| KARHUTLA_NOVEMBER_2026_1.csv | November dataset |
+| DATASET_KEBAKARAN_HUTAN_AGUSTUS_NOVEMBER_2026.csv | Combined dataset from August to November |
 
 ## Dataset Summary
 
 A total of 2,067 records were collected from Platform X using the keyword "kebakaran hutan" during the four-month observation period.
 
-The monthly datasets are stored separately and will be processed further during the dataset combination and preprocessing stages.
+The four monthly datasets were combined into a single dataset containing 1,753 unique records after duplicate removal.
 
-The collected data are intended for subsequent data selection, preprocessing, and sentiment analysis.
+The combined dataset is prepared for subsequent data selection, preprocessing, and sentiment analysis.
