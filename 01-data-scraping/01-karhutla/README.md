@@ -6,7 +6,7 @@ Data collection was conducted using Tweet Harvest through Google Colab during th
 
 ## Data Collection Period
 
-August 1 – November 30, 2026.
+August 1 – November 30, 2026. 
 
 ## Search Keyword 
 
