@@ -24,7 +24,7 @@ August 1 – November 30, 2026.
 ## Tools and Technologies
 
 - Python
-- Google Colab
+- Google Colab 
 - Tweet Harvest
 - Pandas
 
