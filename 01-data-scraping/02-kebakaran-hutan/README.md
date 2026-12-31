@@ -1,6 +1,6 @@
 # Forest Fire Data Scraping
 
-This directory contains the Python notebook and datasets collected from Platform X using the search keyword **"kebakaran hutan"**.
+This directory contains the Python notebook and monthly datasets collected from Platform X using the search keyword **"kebakaran hutan"**.
 
 Data collection was conducted using Tweet Harvest through Google Colab during the observation period from August 1 to November 30, 2026.
 
@@ -21,12 +21,18 @@ August 1 – November 30, 2026.
 
 ## Repository Contents
 
-This directory includes:
+| File | Description | Number of Records |
+|---|---|---:|
+| 2_SCRAPING_KEBAKARAN_HUTAN_AUGUST_NOVEMBER_2026.ipynb | Python notebook for data scraping | - |
+| KARHUTLA_AGUSTUS_2026_1.csv | August dataset | 526 |
+| KARHUTLA_SEPTEMBER_2026_1.csv | September dataset | 641 |
+| KARHUTLA_OKTOBER_2026_1.csv | October dataset | 460 |
+| KARHUTLA_NOVEMBER_2026_1.csv | November dataset | 440 |
 
-- Python notebook for scraping forest fire-related comments.
-- Monthly CSV datasets collected from August to November 2026.
-- Combined CSV dataset containing the collected records.
+## Dataset Summary
 
-## Dataset Description
+A total of 2,067 records were collected from Platform X using the keyword "kebakaran hutan" during the four-month observation period.
 
-The collected datasets contain public comments related to forest fires on Platform X. The data were collected separately for each month and prepared for subsequent data selection, preprocessing, and sentiment analysis.
+The monthly datasets are stored separately and will be processed further during the dataset combination and preprocessing stages.
+
+The collected data are intended for subsequent data selection, preprocessing, and sentiment analysis.
