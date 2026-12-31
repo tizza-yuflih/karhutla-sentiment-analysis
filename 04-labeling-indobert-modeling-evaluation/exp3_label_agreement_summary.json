@@ -1,0 +1,24 @@
+{
+  "total_comments": 3844,
+  "agreement_count": 1986,
+  "agreement_rate": 0.5166493236212278,
+  "disagreement_count": 1858,
+  "disagreement_rate": 0.4833506763787721,
+  "cohen_kappa": 0.08064414811946685,
+  "inset_distribution": {
+    "negative": 3218,
+    "positive": 515,
+    "neutral": 111
+  },
+  "sentiword_distribution": {
+    "negative": 1976,
+    "positive": 1093,
+    "neutral": 775
+  },
+  "pseudo_label_distribution": {
+    "abstain": 1858,
+    "negative": 1789,
+    "positive": 147,
+    "neutral": 50
+  }
+}
